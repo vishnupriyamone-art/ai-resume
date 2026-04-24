@@ -1,0 +1,22 @@
+# SECURITY — never commit these
+.env
+.env.local
+.env.production
+.env*.local
+
+# Next.js
+.next/
+out/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
